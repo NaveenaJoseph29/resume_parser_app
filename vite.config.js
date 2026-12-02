@@ -9,7 +9,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://resume-parser-server-nu.vercel.app",
+        target: "http://localhost:3001",
         changeOrigin: true,
       },
     },
