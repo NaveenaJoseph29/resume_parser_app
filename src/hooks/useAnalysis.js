@@ -28,5 +28,8 @@ export function useAnalysis() {
     }
   }, []);
 
-  return { result, isAnalyzing, error, run };
+  // Lets the page show a saved report (from the history) in the same scorecard as a new one.
+  const showReport = useCallback((report) => setResult(report), []);
+
+  return { result, isAnalyzing, error, run, showReport };
 }
